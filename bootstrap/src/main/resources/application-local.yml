@@ -10,6 +10,20 @@ spring:
       hibernate:
         format_sql: true
 
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/localdatabase}
+    username: ${DATABASE_USERNAME:localuser}
+    password: ${DATABASE_PASSWORD:localpassword}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      pool-name: WalkDogHikariCP
+      maximum-pool-size: ${DB_POOL_SIZE:10}
+      minimum-idle: 5
+      connection-timeout: 30000
+      idle-timeout: 600000
+      max-lifetime: 1800000
+      auto-commit: true
+
 logging:
   level:
     root: INFO

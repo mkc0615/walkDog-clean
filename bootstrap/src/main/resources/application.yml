@@ -23,22 +23,6 @@ spring:
         order_inserts: true
         order_updates: true
 
-  # ===================================================================
-  # Database Configuration
-  # ===================================================================
-  datasource:
-    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/walkdog}
-    username: ${DATABASE_USERNAME:walkdog}
-    password: ${DATABASE_PASSWORD:walkdog}
-    driver-class-name: org.postgresql.Driver
-    hikari:
-      pool-name: WalkDogHikariCP
-      maximum-pool-size: ${DB_POOL_SIZE:10}
-      minimum-idle: 5
-      connection-timeout: 30000
-      idle-timeout: 600000
-      max-lifetime: 1800000
-      auto-commit: true
 
   # ===================================================================
   # Kafka Configuration

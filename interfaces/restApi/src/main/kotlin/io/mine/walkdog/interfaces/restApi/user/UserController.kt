@@ -152,11 +152,7 @@ class UserController(
     }
 
     @GetMapping("/test/users")
-    fun testUserApi(): ResponseEntity<ApiResponse<UserResponse>> {
-        val query = mapper.toEmailQuery("test@test.com")
-        val userDto = getUserByEmailUseCase.execute(query)
-        val response = mapper.toResponse(userDto)
-
-        return ResponseEntity.ok(ApiResponse.success(response, "testing api"))
+    fun testUserApi(): ResponseEntity<ApiResponse<String>> {
+        return ResponseEntity.ok(ApiResponse.success("user data", "testing api"))
     }
 }
