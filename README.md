@@ -57,29 +57,6 @@ ENVIRONMENT=local
 CORS_ALLOWED_ORIGINS=http://localhost:3000,http://localhost:8080
 ```
 
-## Database Setup
-
-```sql
-CREATE DATABASE walkdog;
-CREATE USER walkdog WITH PASSWORD 'walkdog';
-GRANT ALL PRIVILEGES ON DATABASE walkdog TO walkdog;
-
-CREATE TABLE users (
-    id VARCHAR(36) PRIMARY KEY,
-    email VARCHAR(255) NOT NULL UNIQUE,
-    username VARCHAR(50) NOT NULL,
-    password VARCHAR(50) NOT NULL,
-    status VARCHAR(30) NOT NULL,
-    created_at TIMESTAMP NOT NULL,
-    updated_at TIMESTAMP NOT NULL
-);
-
-CREATE INDEX idx_users_email ON users(email);
-CREATE INDEX idx_users_username ON users(username);
-
-more tables to come...
-```
-
 ## Build & Run
 ```bash
 # Build the project
