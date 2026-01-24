@@ -13,8 +13,9 @@ dependencies {
     implementation(project(":domain"))
     implementation(project(":application"))
 
-    implementation("org.springframework.kafka:spring-kafka") // includes slf4j
+    implementation("org.springframework.kafka:spring-kafka")
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
+    implementation("org.slf4j:slf4j-api")
 
     // Testing
     testImplementation("org.springframework.boot:spring-boot-starter-test")

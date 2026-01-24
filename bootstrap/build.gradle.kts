@@ -41,10 +41,14 @@ dependencies {
     testImplementation("com.h2database:h2")
 }
 
-tasks.withType<BootJar>().configureEach {
-    enabled = true
+tasks {
+    jar {
+        enabled = false
+    }
 }
 
-tasks.withType<Jar>().configureEach {
-    enabled = false
+kotlin {
+    compilerOptions {
+        freeCompilerArgs.addAll("-Xjsr305=strict")
+    }
 }
