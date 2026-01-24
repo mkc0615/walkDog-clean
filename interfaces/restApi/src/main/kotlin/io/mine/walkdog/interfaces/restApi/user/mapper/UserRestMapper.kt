@@ -1,10 +1,6 @@
 package io.mine.walkdog.interfaces.restApi.user.mapper
 
-import io.mine.walkdog.application.user.command.ActivateUserCommand
-import io.mine.walkdog.application.user.command.CreateUserCommand
-import io.mine.walkdog.application.user.command.DeactivateUserCommand
-import io.mine.walkdog.application.user.command.UpdateEmailCommand
-import io.mine.walkdog.application.user.command.UpdateUserNameCommand
+import io.mine.walkdog.application.user.command.*
 import io.mine.walkdog.application.user.dto.PageDto
 import io.mine.walkdog.application.user.dto.UserDto
 import io.mine.walkdog.application.user.query.GetUserByEmailQuery
@@ -15,7 +11,6 @@ import io.mine.walkdog.interfaces.restApi.user.dto.inputs.UpdateEmailRequest
 import io.mine.walkdog.interfaces.restApi.user.dto.inputs.UpdateUserNameRequest
 import io.mine.walkdog.interfaces.restApi.user.dto.outputs.UserListResponse
 import io.mine.walkdog.interfaces.restApi.user.dto.outputs.UserResponse
-import org.apache.catalina.User
 import org.springframework.stereotype.Component
 
 @Component
